@@ -1,0 +1,15 @@
+*.plist
+*.aml
+*.kext
+*.pkg
+*.dmg
+*.zip
+*.panic
+*.log
+*.reg
+*.key
+*.pem
+*.mobileprovision
+.env
+macos-state-*.txt
+EFI/
