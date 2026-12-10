@@ -1,0 +1,9 @@
+source-review/
+macos-state-*.txt
+*.panic
+*.log
+*.reg
+*.key
+*.pem
+*.mobileprovision
+.env
